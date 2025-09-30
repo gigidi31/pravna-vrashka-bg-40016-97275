@@ -1,0 +1,20 @@
+# https://www.robotstxt.org/robotstxt.html
+# Allow all search engines to index public pages
+User-agent: *
+Allow: /
+Allow: /lawyers
+Allow: /about
+Allow: /faq
+Allow: /contact
+Allow: /privacy
+Allow: /terms
+
+# Disallow private/authenticated pages
+Disallow: /dashboard
+Disallow: /auth
+Disallow: /appointments
+Disallow: /chat
+Disallow: /lawyer-profile-edit
+
+# Sitemap
+Sitemap: https://yuristbg.lovable.app/sitemap.xml
